@@ -87,6 +87,7 @@ These are both good questions. The answer to them is that this is a repo of how 
 - [Standard ML](if/sml/WhatIf.sml)
 - [Erlang](if/erlang/WhatIf.erl)
 - [Elixir](if/elixir/WhatIf.exs)
+- [Gleam](if/gleam/whatif.gleam)
 
 ## Credits
 
