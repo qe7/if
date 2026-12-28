@@ -58,6 +58,7 @@ These are both good questions. The answer to them is that this is a repo of how 
 - [Lua](if/lua/WhatIf.lua)
 - [Tcl](if/tcl/WhatIf.tcl)
 - [R](if/r/WhatIf.R)
+- [Julia](if/julia/WhatIf.jl)
 
 ## Credits
 
