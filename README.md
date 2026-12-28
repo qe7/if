@@ -60,6 +60,7 @@ These are both good questions. The answer to them is that this is a repo of how 
 - [R](if/r/WhatIf.R)
 - [Julia](if/julia/WhatIf.jl)
 - [Octave](if/octave/WhatIf.m)
+- [Icon](if/icon/WhatIf.icn)
 
 ## Credits
 
