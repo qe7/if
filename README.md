@@ -76,6 +76,7 @@ These are both good questions. The answer to them is that this is a repo of how 
 - [Xonsh](if/xonsh/WhatIf.xsh)
 - [PowerShell](if/powershell/WhatIf.ps1)
 - [Common Lisp](if/commonlisp/WhatIf.lisp)
+- [Emacs Lisp](if/emacslisp/WhatIf.el)
 
 ## Credits
 
