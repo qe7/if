@@ -84,6 +84,7 @@ These are both good questions. The answer to them is that this is a repo of how 
 - [Janet](if/janet/WhatIf.janet)
 - [Haskell](if/haskell/WhatIf.hs)
 - [OCaml](if/ocaml/WhatIf.ml)
+- [Standard ML](if/sml/WhatIf.sml)
 
 ## Credits
 
