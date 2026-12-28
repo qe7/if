@@ -113,6 +113,7 @@ These are both good questions. The answer to them is that this is a repo of how 
 - [Vim script](if/vimscript/WhatIf.vim)
 - [GDB script](if/gdb/WhatIf.gdb)
 - [sed](if/sed/WhatIf.sed)
+- [gvpr](if/gvpr/WhatIf.gvpr)
 
 ## Credits
 

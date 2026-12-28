@@ -1,0 +1,80 @@
+BEGIN {
+    int a = 1;
+    int b = 1;
+    int c = 1;
+    int d = 1;
+    int e = 1;
+    int f = 1;
+    int g = 1;
+    int h = 1;
+    int i = 1;
+    int j = 1;
+    int k = 1;
+    int l = 1;
+    int m = 1;
+    int n = 1;
+    int o = 1;
+    int p = 1;
+    int q = 1;
+    int r = 1;
+    int s = 1;
+    int t = 1;
+    int u = 1;
+    int v = 1;
+    int w = 1;
+    int x = 1;
+    int y = 1;
+    int z = 1;
+
+    if (a == b) {
+        if (b == c) {
+            if (c == d) {
+                if (d == e) {
+                    if (e == f) {
+                        if (f == g) {
+                            if (g == h) {
+                                if (h == i) {
+                                    if (i == j) {
+                                        if (j == k) {
+                                            if (k == l) {
+                                                if (l == m) {
+                                                    if (m == n) {
+                                                        if (n == o) {
+                                                            if (o == p) {
+                                                                if (p == q) {
+                                                                    if (q == r) {
+                                                                        if (r == s) {
+                                                                            if (s == t) {
+                                                                                if (t == u) {
+                                                                                    if (u == v) {
+                                                                                        if (v == w) {
+                                                                                            if (w == x) {
+                                                                                                if (x == y) {
+                                                                                                    if (y == z) {
+                                                                                                        printf("I have issues and I know it :) gvpr strong coder man\n");
+                                                                                                    }
+                                                                                                }
+                                                                                            }
+                                                                                        }
+                                                                                    }
+                                                                                }
+                                                                            }
+                                                                        }
+                                                                    }
+                                                                }
+                                                            }
+                                                        }
+                                                    }
+                                                }
+                                            }
+                                        }
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+}
