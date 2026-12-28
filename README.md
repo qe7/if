@@ -56,6 +56,7 @@ These are both good questions. The answer to them is that this is a repo of how 
 - [PHP](if/php/WhatIf.php)
 - [Perl](if/perl/WhatIf.pl)
 - [Lua](if/lua/WhatIf.lua)
+- [Tcl](if/tcl/WhatIf.tcl)
 
 ## Credits
 
