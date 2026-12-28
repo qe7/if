@@ -39,6 +39,7 @@ These are both good questions. The answer to them is that this is a repo of how 
 - [Pascal](if/pascal/WhatIf.pas)
 - [Modula-2](if/modula2/WhatIf.mod)
 - [ALGOL 68](if/algol68/WhatIf.a68)
+- [FreeBASIC](if/freebasic/WhatIf.bas)
 
 ## Credits
 
