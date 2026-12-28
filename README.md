@@ -68,6 +68,7 @@ These are both good questions. The answer to them is that this is a repo of how 
 - [POSIX sh](if/sh/WhatIf.sh)
 - [Bash](if/bash/WhatIf.bash)
 - [Zsh](if/zsh/WhatIf.zsh)
+- [KornShell](if/ksh/WhatIf.ksh)
 
 ## Credits
 
