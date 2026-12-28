@@ -126,6 +126,7 @@ These are both good questions. The answer to them is that this is a repo of how 
 - [POV-Ray SDL](if/povray/WhatIf.pov)
 - [Verilog](if/verilog/WhatIf.v)
 - [SCSS](if/scss/WhatIf.scss)
+- [Stylus](if/stylus/WhatIf.styl)
 
 ## Credits
 
