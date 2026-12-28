@@ -24,6 +24,7 @@ These are both good questions. The answer to them is that this is a repo of how 
 - [Go](if/go/WhatIf.go)
 - [Rust](if/rust/WhatIf.rs)
 - [Zig](if/zig/WhatIf.zig)
+- [D](if/d/WhatIf.d)
 
 ## Credits
 
