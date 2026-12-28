@@ -62,6 +62,7 @@ These are both good questions. The answer to them is that this is a repo of how 
 - [Octave](if/octave/WhatIf.m)
 - [Icon](if/icon/WhatIf.icn)
 - [Cython](if/cython/WhatIf.pyx)
+- [Hy](if/hy/WhatIf.hy)
 
 ## Credits
 
