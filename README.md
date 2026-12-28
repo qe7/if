@@ -72,6 +72,7 @@ These are both good questions. The answer to them is that this is a repo of how 
 - [tcsh](if/tcsh/WhatIf.tcsh)
 - [fish](if/fish/WhatIf.fish)
 - [Nushell](if/nushell/WhatIf.nu)
+- [Elvish](if/elvish/WhatIf.elv)
 
 ## Credits
 
