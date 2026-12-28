@@ -26,6 +26,7 @@ These are both good questions. The answer to them is that this is a repo of how 
 - [Zig](if/zig/WhatIf.zig)
 - [D](if/d/WhatIf.d)
 - [Nim](if/nim/WhatIf.nim)
+- [Crystal](if/crystal/WhatIf.cr)
 
 ## Credits
 
