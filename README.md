@@ -51,6 +51,7 @@ These are both good questions. The answer to them is that this is a repo of how 
 - [JavaScript](if/javascript/WhatIf.js)
 - [TypeScript](if/typescript/WhatIf.ts)
 - [CoffeeScript](if/coffeescript/WhatIf.coffee)
+- [LiveScript](if/livescript/WhatIf.ls)
 
 ## Credits
 
