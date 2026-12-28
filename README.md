@@ -116,6 +116,7 @@ These are both good questions. The answer to them is that this is a repo of how 
 - [gvpr](if/gvpr/WhatIf.gvpr)
 - [PostScript](if/postscript/WhatIf.ps)
 - [TeX](if/tex/WhatIf.tex)
+- [MetaPost](if/metapost/WhatIf.mp)
 
 ## Credits
 
