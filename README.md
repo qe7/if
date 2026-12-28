@@ -86,6 +86,7 @@ These are both good questions. The answer to them is that this is a repo of how 
 - [OCaml](if/ocaml/WhatIf.ml)
 - [Standard ML](if/sml/WhatIf.sml)
 - [Erlang](if/erlang/WhatIf.erl)
+- [Elixir](if/elixir/WhatIf.exs)
 
 ## Credits
 
