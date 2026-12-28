@@ -80,6 +80,7 @@ These are both good questions. The answer to them is that this is a repo of how 
 - [Scheme](if/scheme/WhatIf.scm)
 - [Racket](if/racket/WhatIf.rkt)
 - [Clojure](if/clojure/WhatIf.clj)
+- [Fennel](if/fennel/WhatIf.fnl)
 
 ## Credits
 
