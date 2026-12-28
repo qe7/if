@@ -22,6 +22,7 @@ These are both good questions. The answer to them is that this is a repo of how 
 - [Visual Basic .NET](if/vbnet/WhatIf.vb)
 - [Objective-C](if/objc/WhatIf.m)
 - [Go](if/go/WhatIf.go)
+- [Rust](if/rust/WhatIf.rs)
 
 ## Credits
 
