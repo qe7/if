@@ -107,6 +107,7 @@ These are both good questions. The answer to them is that this is a repo of how 
 - [CMake](if/cmake/WhatIf.cmake)
 - [Meson](if/meson/meson.build)
 - [m4](if/m4/WhatIf.m4)
+- [SQL (SQLite)](if/sqlite/WhatIf.sql)
 
 ## Credits
 
