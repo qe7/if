@@ -120,6 +120,7 @@ These are both good questions. The answer to them is that this is a repo of how 
 - [groff](if/groff/WhatIf.roff)
 - [Typst](if/typst/WhatIf.typ)
 - [XSLT](if/xslt/WhatIf.xsl)
+- [gnuplot](if/gnuplot/WhatIf.gp)
 
 ## Credits
 
