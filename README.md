@@ -67,6 +67,7 @@ These are both good questions. The answer to them is that this is a repo of how 
 - [jq](if/jq/WhatIf.jq)
 - [POSIX sh](if/sh/WhatIf.sh)
 - [Bash](if/bash/WhatIf.bash)
+- [Zsh](if/zsh/WhatIf.zsh)
 
 ## Credits
 
