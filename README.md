@@ -35,6 +35,7 @@ These are both good questions. The answer to them is that this is a repo of how 
 - [Pony](if/pony/WhatIf.pony)
 - [Ada](if/ada/whatif.adb)
 - [Fortran](if/fortran/WhatIf.f90)
+- [COBOL](if/cobol/WhatIf.cob)
 
 ## Credits
 
