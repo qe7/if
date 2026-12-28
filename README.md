@@ -91,6 +91,7 @@ These are both good questions. The answer to them is that this is a repo of how 
 - [Prolog](if/prolog/WhatIf.pl)
 - [Lean](if/lean/WhatIf.lean)
 - [Agda](if/agda/WhatIf.agda)
+- [Koka](if/koka/whatif.kk)
 
 ## Credits
 
