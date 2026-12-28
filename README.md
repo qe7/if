@@ -37,6 +37,7 @@ These are both good questions. The answer to them is that this is a repo of how 
 - [Fortran](if/fortran/WhatIf.f90)
 - [COBOL](if/cobol/WhatIf.cob)
 - [Pascal](if/pascal/WhatIf.pas)
+- [Modula-2](if/modula2/WhatIf.mod)
 
 ## Credits
 
