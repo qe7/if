@@ -104,6 +104,7 @@ These are both good questions. The answer to them is that this is a repo of how 
 - [Jsonnet](if/jsonnet/WhatIf.jsonnet)
 - [HCL (OpenTofu)](if/hcl/WhatIf.tf)
 - [Make](if/make/WhatIf.mk)
+- [CMake](if/cmake/WhatIf.cmake)
 
 ## Credits
 
