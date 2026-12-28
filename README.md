@@ -94,6 +94,7 @@ These are both good questions. The answer to them is that this is a repo of how 
 - [Koka](if/koka/whatif.kk)
 - [Maxima](if/maxima/WhatIf.mac)
 - [GAP](if/gap/WhatIf.g)
+- [PARI/GP](if/pari/WhatIf.gp)
 
 ## Credits
 
