@@ -63,6 +63,7 @@ These are both good questions. The answer to them is that this is a repo of how 
 - [Icon](if/icon/WhatIf.icn)
 - [Cython](if/cython/WhatIf.pyx)
 - [Hy](if/hy/WhatIf.hy)
+- [AWK](if/awk/WhatIf.awk)
 
 ## Credits
 
