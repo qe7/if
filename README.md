@@ -64,6 +64,7 @@ These are both good questions. The answer to them is that this is a repo of how 
 - [Cython](if/cython/WhatIf.pyx)
 - [Hy](if/hy/WhatIf.hy)
 - [AWK](if/awk/WhatIf.awk)
+- [jq](if/jq/WhatIf.jq)
 
 ## Credits
 
