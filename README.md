@@ -111,6 +111,7 @@ These are both good questions. The answer to them is that this is a repo of how 
 - [PL/pgSQL](if/plpgsql/WhatIf.sql)
 - [MariaDB SQL](if/mariadb/WhatIf.sql)
 - [Vim script](if/vimscript/WhatIf.vim)
+- [GDB script](if/gdb/WhatIf.gdb)
 
 ## Credits
 
