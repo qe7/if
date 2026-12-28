@@ -50,6 +50,7 @@ These are both good questions. The answer to them is that this is a repo of how 
 - [LLVM IR](if/llvm/WhatIf.ll)
 - [JavaScript](if/javascript/WhatIf.js)
 - [TypeScript](if/typescript/WhatIf.ts)
+- [CoffeeScript](if/coffeescript/WhatIf.coffee)
 
 ## Credits
 
