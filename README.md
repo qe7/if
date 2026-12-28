@@ -100,6 +100,7 @@ These are both good questions. The answer to them is that this is a repo of how 
 - [Nix](if/nix/WhatIf.nix)
 - [Dhall](if/dhall/WhatIf.dhall)
 - [Nickel](if/nickel/WhatIf.ncl)
+- [CUE](if/cue/WhatIf.cue)
 
 ## Credits
 
