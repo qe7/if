@@ -49,6 +49,7 @@ These are both good questions. The answer to them is that this is a repo of how 
 - [WebAssembly Text](if/wat/WhatIf.wat)
 - [LLVM IR](if/llvm/WhatIf.ll)
 - [JavaScript](if/javascript/WhatIf.js)
+- [TypeScript](if/typescript/WhatIf.ts)
 
 ## Credits
 
