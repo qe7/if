@@ -74,6 +74,7 @@ These are both good questions. The answer to them is that this is a repo of how 
 - [Nushell](if/nushell/WhatIf.nu)
 - [Elvish](if/elvish/WhatIf.elv)
 - [Xonsh](if/xonsh/WhatIf.xsh)
+- [PowerShell](if/powershell/WhatIf.ps1)
 
 ## Credits
 
