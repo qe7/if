@@ -53,6 +53,7 @@ These are both good questions. The answer to them is that this is a repo of how 
 - [CoffeeScript](if/coffeescript/WhatIf.coffee)
 - [LiveScript](if/livescript/WhatIf.ls)
 - [Ruby](if/ruby/WhatIf.rb)
+- [PHP](if/php/WhatIf.php)
 
 ## Credits
 
