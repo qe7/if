@@ -1,0 +1,80 @@
+BEGIN
+  BOOL a = TRUE;
+  BOOL b = TRUE;
+  BOOL c = TRUE;
+  BOOL d = TRUE;
+  BOOL e = TRUE;
+  BOOL f = TRUE;
+  BOOL g = TRUE;
+  BOOL h = TRUE;
+  BOOL i = TRUE;
+  BOOL j = TRUE;
+  BOOL k = TRUE;
+  BOOL l = TRUE;
+  BOOL m = TRUE;
+  BOOL n = TRUE;
+  BOOL o = TRUE;
+  BOOL p = TRUE;
+  BOOL q = TRUE;
+  BOOL r = TRUE;
+  BOOL s = TRUE;
+  BOOL t = TRUE;
+  BOOL u = TRUE;
+  BOOL v = TRUE;
+  BOOL w = TRUE;
+  BOOL x = TRUE;
+  BOOL y = TRUE;
+  BOOL z = TRUE;
+
+  IF a = b THEN
+    IF b = c THEN
+      IF c = d THEN
+        IF d = e THEN
+          IF e = f THEN
+            IF f = g THEN
+              IF g = h THEN
+                IF h = i THEN
+                  IF i = j THEN
+                    IF j = k THEN
+                      IF k = l THEN
+                        IF l = m THEN
+                          IF m = n THEN
+                            IF n = o THEN
+                              IF o = p THEN
+                                IF p = q THEN
+                                  IF q = r THEN
+                                    IF r = s THEN
+                                      IF s = t THEN
+                                        IF t = u THEN
+                                          IF u = v THEN
+                                            IF v = w THEN
+                                              IF w = x THEN
+                                                IF x = y THEN
+                                                  IF y = z THEN
+                                                    print(("I have issues and I know it :) algol 68 strong coder man", new line))
+                                                  FI
+                                                FI
+                                              FI
+                                            FI
+                                          FI
+                                        FI
+                                      FI
+                                    FI
+                                  FI
+                                FI
+                              FI
+                            FI
+                          FI
+                        FI
+                      FI
+                    FI
+                  FI
+                FI
+              FI
+            FI
+          FI
+        FI
+      FI
+    FI
+  FI
+END
