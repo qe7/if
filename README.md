@@ -34,6 +34,7 @@ These are both good questions. The answer to them is that this is a repo of how 
 - [Vala](if/vala/WhatIf.vala)
 - [Pony](if/pony/WhatIf.pony)
 - [Ada](if/ada/whatif.adb)
+- [Fortran](if/fortran/WhatIf.f90)
 
 ## Credits
 
