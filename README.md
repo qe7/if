@@ -92,6 +92,7 @@ These are both good questions. The answer to them is that this is a repo of how 
 - [Lean](if/lean/WhatIf.lean)
 - [Agda](if/agda/WhatIf.agda)
 - [Koka](if/koka/whatif.kk)
+- [Maxima](if/maxima/WhatIf.mac)
 
 ## Credits
 
