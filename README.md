@@ -42,6 +42,7 @@ These are both good questions. The answer to them is that this is a repo of how 
 - [FreeBASIC](if/freebasic/WhatIf.bas)
 - [Haxe](if/haxe/WhatIf.hx)
 - [Neko](if/neko/WhatIf.neko)
+- [Scala](if/scala/WhatIf.scala)
 
 ## Credits
 
