@@ -36,6 +36,7 @@ These are both good questions. The answer to them is that this is a repo of how 
 - [Ada](if/ada/whatif.adb)
 - [Fortran](if/fortran/WhatIf.f90)
 - [COBOL](if/cobol/WhatIf.cob)
+- [Pascal](if/pascal/WhatIf.pas)
 
 ## Credits
 
