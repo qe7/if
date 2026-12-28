@@ -48,6 +48,7 @@ These are both good questions. The answer to them is that this is a repo of how 
 - [x86-64 Assembly](if/asm/WhatIf.asm)
 - [WebAssembly Text](if/wat/WhatIf.wat)
 - [LLVM IR](if/llvm/WhatIf.ll)
+- [JavaScript](if/javascript/WhatIf.js)
 
 ## Credits
 
