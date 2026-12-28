@@ -81,6 +81,7 @@ These are both good questions. The answer to them is that this is a repo of how 
 - [Racket](if/racket/WhatIf.rkt)
 - [Clojure](if/clojure/WhatIf.clj)
 - [Fennel](if/fennel/WhatIf.fnl)
+- [Janet](if/janet/WhatIf.janet)
 
 ## Credits
 
