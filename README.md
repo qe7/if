@@ -15,6 +15,7 @@ These are both good questions. The answer to them is that this is a repo of how 
 - [Java](if/java/WhatIf.java)
 - [C++](if/cpp/WhatIf.cpp)
 - [Kotlin](if/kotlin/WhatIf.kt)
+- [Python](if/py/WhatIf.py)
 
 ## Credits
 
