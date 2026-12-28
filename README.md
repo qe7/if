@@ -10,6 +10,10 @@ Looking at the code in this repo, you may wonder to yourself: couldn't this all 
 
 These are both good questions. The answer to them is that this is a repo of how not to code, and the most useless if statements in every language.
 
+## Languages
+
+- [Java](if/java/WhatIf.java)
+
 ## Credits
 
 [Silver](https://github.com/7qt) - Whole reason this joke exists.
