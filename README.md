@@ -29,6 +29,7 @@ These are both good questions. The answer to them is that this is a repo of how 
 - [Crystal](if/crystal/WhatIf.cr)
 - [Odin](if/odin/WhatIf.odin)
 - [Hare](if/hare/WhatIf.ha)
+- [C3](if/c3/WhatIf.c3)
 
 ## Credits
 
