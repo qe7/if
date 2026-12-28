@@ -121,6 +121,7 @@ These are both good questions. The answer to them is that this is a repo of how 
 - [Typst](if/typst/WhatIf.typ)
 - [XSLT](if/xslt/WhatIf.xsl)
 - [gnuplot](if/gnuplot/WhatIf.gp)
+- [Asymptote](if/asymptote/WhatIf.asy)
 
 ## Credits
 
