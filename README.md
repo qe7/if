@@ -129,6 +129,7 @@ These are both good questions. The answer to them is that this is a repo of how 
 - [Stylus](if/stylus/WhatIf.styl)
 - [Pug](if/pug/WhatIf.pug)
 - [dc](if/dc/WhatIf.dc)
+- [Brainfuck](if/brainfuck/WhatIf.bf)
 
 ## Credits
 
