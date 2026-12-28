@@ -32,6 +32,7 @@ These are both good questions. The answer to them is that this is a repo of how 
 - [C3](if/c3/WhatIf.c3)
 - [V](if/v/WhatIf.v)
 - [Vala](if/vala/WhatIf.vala)
+- [Pony](if/pony/WhatIf.pony)
 
 ## Credits
 
