@@ -83,6 +83,7 @@ These are both good questions. The answer to them is that this is a repo of how 
 - [Fennel](if/fennel/WhatIf.fnl)
 - [Janet](if/janet/WhatIf.janet)
 - [Haskell](if/haskell/WhatIf.hs)
+- [OCaml](if/ocaml/WhatIf.ml)
 
 ## Credits
 
