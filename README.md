@@ -78,6 +78,7 @@ These are both good questions. The answer to them is that this is a repo of how 
 - [Common Lisp](if/commonlisp/WhatIf.lisp)
 - [Emacs Lisp](if/emacslisp/WhatIf.el)
 - [Scheme](if/scheme/WhatIf.scm)
+- [Racket](if/racket/WhatIf.rkt)
 
 ## Credits
 
