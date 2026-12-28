@@ -1,1 +1,15 @@
-# if
+# IF code
+
+This repo will contain if statements for every coding language. The original project started on 04/02/2021. I didn't expect it to take long, but I found it funny when my friend did it in C++ in a Discord server.
+
+This is a remake of [7qt/if](https://github.com/7qt/if).
+
+## About
+
+Looking at the code in this repo, you may wonder to yourself: couldn't this all be in one if statement? Or a better question: WHY!?
+
+These are both good questions. The answer to them is that this is a repo of how not to code, and the most useless if statements in every language.
+
+## Credits
+
+[Silver](https://github.com/7qt) - Whole reason this joke exists.
