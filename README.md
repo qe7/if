@@ -122,6 +122,7 @@ These are both good questions. The answer to them is that this is a repo of how 
 - [XSLT](if/xslt/WhatIf.xsl)
 - [gnuplot](if/gnuplot/WhatIf.gp)
 - [Asymptote](if/asymptote/WhatIf.asy)
+- [OpenSCAD](if/openscad/WhatIf.scad)
 
 ## Credits
 
