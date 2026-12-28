@@ -18,6 +18,7 @@ These are both good questions. The answer to them is that this is a repo of how 
 - [Python](if/py/WhatIf.py)
 - [C](if/c/WhatIf.c)
 - [C#](if/csharp/WhatIf.cs)
+- [F#](if/fsharp/WhatIf.fs)
 
 ## Credits
 
