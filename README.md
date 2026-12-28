@@ -41,6 +41,7 @@ These are both good questions. The answer to them is that this is a repo of how 
 - [ALGOL 68](if/algol68/WhatIf.a68)
 - [FreeBASIC](if/freebasic/WhatIf.bas)
 - [Haxe](if/haxe/WhatIf.hx)
+- [Neko](if/neko/WhatIf.neko)
 
 ## Credits
 
