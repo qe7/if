@@ -123,6 +123,7 @@ These are both good questions. The answer to them is that this is a repo of how 
 - [gnuplot](if/gnuplot/WhatIf.gp)
 - [Asymptote](if/asymptote/WhatIf.asy)
 - [OpenSCAD](if/openscad/WhatIf.scad)
+- [POV-Ray SDL](if/povray/WhatIf.pov)
 
 ## Credits
 
