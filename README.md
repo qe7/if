@@ -13,6 +13,7 @@ These are both good questions. The answer to them is that this is a repo of how 
 ## Languages
 
 - [Java](if/java/WhatIf.java)
+- [C++](if/cpp/WhatIf.cpp)
 
 ## Credits
 
