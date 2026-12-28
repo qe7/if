@@ -101,6 +101,7 @@ These are both good questions. The answer to them is that this is a repo of how 
 - [Dhall](if/dhall/WhatIf.dhall)
 - [Nickel](if/nickel/WhatIf.ncl)
 - [CUE](if/cue/WhatIf.cue)
+- [Jsonnet](if/jsonnet/WhatIf.jsonnet)
 
 ## Credits
 
