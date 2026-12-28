@@ -90,6 +90,7 @@ These are both good questions. The answer to them is that this is a repo of how 
 - [Gleam](if/gleam/whatif.gleam)
 - [Prolog](if/prolog/WhatIf.pl)
 - [Lean](if/lean/WhatIf.lean)
+- [Agda](if/agda/WhatIf.agda)
 
 ## Credits
 
